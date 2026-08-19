@@ -1,6 +1,6 @@
 SHELL := /bin/zsh
 .SHELLFLAGS := -c
-
+#
 TARGET := xtensa-esp32s3-none-elf
 APP := stone-of-woe
 BIN := target/$(TARGET)/release/$(APP)
